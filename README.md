@@ -9,7 +9,7 @@ This tool automates that claiming step:
 
 1. You paste an App Store link (or just the app ID) into the tool.
 2. It opens the corresponding `itms://` link using **iTunes 12.6.5.3**.
-3. Opening the app's page in iTunes this way claims it to your iCloud/Apple ID — even if you don't install it through iTunes itself.
+3. Opening the app's page in iTunes and clicking Install this way claims it to your iCloud/Apple ID, and downloads an IPA which you can safely delete — even if you don't install it through iTunes itself.
 4. Afterward, go to the **App Store app on your actual device**, search for the app, and tap Install/Get. Since it's now claimed to your account, the App Store will offer to install the **latest version compatible with your device's iOS version**, instead of forcing the newest release.
 
 This is purely for the *claiming* step — installation always happens through the App Store on your device, not through iTunes.
@@ -33,7 +33,7 @@ This is purely for the *claiming* step — installation always happens through t
    - An iTunes link, e.g. `https://itunes.apple.com/app/id284882215`
    - Just the app ID, e.g. `id284882215` or `284882215`
 3. Click **Open App** (or press Enter).
-4. iTunes 12.6.5.3 will open to that app's page, claiming it to your Apple ID.
+4. iTunes 12.6.5.3 will open to that app's page where you click Install, claiming it to your Apple ID.
 5. On your older device, open the **App Store**, search for the app, and tap Install — you'll be offered the latest version compatible with your device.
 
 ## Running from source
@@ -106,7 +106,7 @@ After building, PyInstaller leaves behind a `build\` folder and a `.spec` file. 
 
 - If nothing happens when you click **Open App**, make sure iTunes 12.6.5.3 is installed and registered as the handler for `itms://` links.
 - If the app doesn't appear in iTunes at all, it likely means Apple has fully delisted it — in that case, no version (old or new) is obtainable through this method.
-- You generally need to have some history with the app on your Apple ID (or the app must still be listed as compatible) for the App Store to offer an older build — results can vary app to app.
+- Generally, the app must still be listed as compatible for the App Store to offer an older build — results can vary app to app.
 
 ## Credits
 
