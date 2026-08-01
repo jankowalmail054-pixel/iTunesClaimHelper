@@ -9,7 +9,7 @@ This tool automates that claiming step:
 
 1. You paste an App Store link (or just the app ID) into the tool.
 2. It opens the corresponding `itms://` link using **iTunes 12.6.5.3**.
-3. Opening the app's page in iTunes and clicking Install this way claims it to your iCloud/Apple ID, and downloads an IPA which you can safely delete — even if you don't install it through iTunes itself.
+3. Opening the app's page in iTunes this way and clicking Install claims it to your iCloud/Apple ID, and downloads an IPA which you can safely delete — even if you don't install it through iTunes itself.
 4. Afterward, go to the **App Store app on your actual device**, search for the app, and tap Install/Get. Since it's now claimed to your account, the App Store will offer to install the **latest version compatible with your device's iOS version**, instead of forcing the newest release.
 
 This is purely for the *claiming* step — installation always happens through the App Store on your device, not through iTunes.
